@@ -12,18 +12,8 @@ export default function Contact() {
       </p>
 
       <div className="contact-links">
-        <a href="mailto:saanvipatakoti06@gmail.com" className="primary-btn">
-          Email Me ↗
-        </a>
-
-        <a
-          href="https://github.com/saanvipatakoti06"
-          target="_blank"
-          rel="noreferrer"
-          className="secondary-btn"
-        >
-          GitHub ↗
-        </a>
+        <p>Email: saanvipatakoti06@gmail.com</p>
+        <p>Phone: +91 9966116509</p>
       </div>
     </section>
   );
