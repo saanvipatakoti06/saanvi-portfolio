@@ -21,7 +21,7 @@ export default function Contact() {
         </p>
 
         <div className="contact-links">
-          <a href="mailto:saanvipatakoti@gmail.com" className="primary-btn">
+          <a href="mailto:saanvipatakoti06@gmail.com" className="primary-btn">
             Email Me ↗
           </a>
 
@@ -32,15 +32,6 @@ export default function Contact() {
             className="secondary-btn"
           >
             GitHub ↗
-          </a>
-
-          <a
-            href="https://www.linkedin.com/"
-            target="_blank"
-            rel="noreferrer"
-            className="secondary-btn"
-          >
-            LinkedIn ↗
           </a>
         </div>
       </motion.div>

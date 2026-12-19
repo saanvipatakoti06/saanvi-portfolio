@@ -1,3 +1,4 @@
+
 import { motion } from 'framer-motion';
 
 export default function Hero() {
@@ -19,15 +20,16 @@ export default function Hero() {
         <p className="hero-intro">HELLO, I'M SAANVI PATAKOTI</p>
 
         <h1>
-          Engineering
+          Building
           <br />
-          ideas into <span>reality.</span>
+          software with <span>purpose.</span>
         </h1>
 
         <p className="hero-description">
-          Computer Science undergraduate and aspiring software
-          engineer passionate about building meaningful,
-          scalable and impactful digital experiences.
+          Computer Science undergraduate graduating in 2027,
+          with an interest in software engineering, full-stack
+          development and problem-solving. I enjoy building
+          practical applications and turning ideas into working solutions.
         </p>
 
         <div className="hero-buttons">
@@ -35,8 +37,8 @@ export default function Hero() {
             Explore My Work <span>↗</span>
           </a>
 
-          <a href="#contact" className="secondary-btn">
-            Let's Connect
+          <a href="/resume.pdf" download className="secondary-btn">
+            Download Resume ↓
           </a>
         </div>
 
@@ -48,15 +50,6 @@ export default function Hero() {
             aria-label="GitHub"
           >
             GH
-          </a>
-
-          <a
-            href="https://www.linkedin.com/"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="LinkedIn"
-          >
-            IN
           </a>
         </div>
       </motion.div>
