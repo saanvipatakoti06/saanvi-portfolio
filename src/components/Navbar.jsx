@@ -1,6 +1,5 @@
 
 import { useState } from 'react';
-import { Menu, X } from 'lucide-react';
 
 const links = [
   { name: 'About', href: '#about' },
@@ -15,13 +14,17 @@ export default function Navbar() {
 
   return (
     <nav className="navbar">
-      <a href="#" className="logo">
+      <a href="#home" className="nav-logo">
         SAANVI<span>.</span>
       </a>
 
-      <div className="desktop-links">
+      <div className={`nav-links ${menuOpen ? 'mobile-open' : ''}`}>
         {links.map((link) => (
-          <a key={link.name} href={link.href}>
+          <a
+            key={link.name}
+            href={link.href}
+            onClick={() => setMenuOpen(false)}
+          >
             {link.name}
           </a>
         ))}
@@ -35,23 +38,10 @@ export default function Navbar() {
         className="menu-toggle"
         onClick={() => setMenuOpen(!menuOpen)}
         aria-label="Toggle navigation"
+        aria-expanded={menuOpen}
       >
-        {menuOpen ? <X /> : <Menu />}
+        {menuOpen ? '×' : '☰'}
       </button>
-
-      {menuOpen && (
-        <div className="mobile-links">
-          {links.map((link) => (
-            <a
-              key={link.name}
-              href={link.href}
-              onClick={() => setMenuOpen(false)}
-            >
-              {link.name}
-            </a>
-          ))}
-        </div>
-      )}
     </nav>
   );
 }
